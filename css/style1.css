@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(224, 138, 110);
+}
+
+a{
+    color: rgb(124, 224, 231);
+    text-decoration: none;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin: 30px;
+    background-color: cadetblue;
+    
+}
+a:hover{
+    background-color: aqua;
+    color: blue;
+
+}
+h1{
+    border: 5px solid white;
+    word-spacing: 30px ;
+    letter-spacing: 30px;
+    text-align: center;
+
+
+}
+p{
+    line-height: 50px;
+
+
+}
+ol{
+    background-color: cadetblue;
+}
+li{
+    background-color: rgb(37, 144, 238);
+    padding: 30px;
+    margin: 10px;
+    border: 20px;
+
+
+
+}
+
+
+
+
+

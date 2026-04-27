@@ -1,0 +1,43 @@
+#heading1{
+
+    color:blue;
+    background: chartreuse;
+}
+#p1{
+color: aqua;
+background-color: chocolate;
+height: 90px;
+
+}
+#p2{
+    color: rgb(255, 250, 255);
+    background-color: rgb(1, 6, 10);
+    height: 120px;
+}
+#p3{
+    color: crimson;
+    background-color: cornflowerblue;
+    height: 60px;
+    
+}
+.simba{
+    color: blueviolet;
+    background-color: purple;
+    height: 70px;
+}
+#D1{
+    color: crimson;
+    background-color: aqua;
+    height: 50px;
+}
+#D2{
+    color: darkgrey;
+    background-color: black;
+    height: 60px;
+}
+body{
+    background-image: url("../images/background.webp");
+
+
+
+}

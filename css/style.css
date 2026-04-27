@@ -1,0 +1,49 @@
+body{
+    background-color: blue;
+}
+h1{
+    color: darkgreen;
+    background-color: chocolate;
+    text-align: center;
+    letter-spacing: 20px;
+    word-spacing: 40px;
+}
+p{
+    background-color: crimson;
+    color: greenyellow;
+    line-height: 30px;
+    text-decoration: line-through;
+}
+h2{background-color: aqua;
+    text-transform: uppercase;
+    /* Border styles */
+    /* border: 10px  solid green; */
+    border-top: 10px solid black;
+    border-bottom: 10px dotted green;
+    border-left: 10px double white;
+    border-right: 10px groove rgb(230, 101, 191);
+    /* pading properties */
+    padding-top: 50px;
+    padding-bottom: 100px;
+    padding-left: 30px;
+    padding-right: 40px;
+    /* margin properties */
+    margin-top: 70px;
+    margin-bottom: 90px;
+    margin-left: 150px;
+    margin-right: 100px;
+
+
+
+}
+a{
+    color: darkmagenta;
+    background-color: aliceblue;
+    text-decoration: none;
+    padding: 20px;
+    margin: 30px;
+}
+a:hover{
+    background-color: fuchsia;
+    color: rgb(10, 11, 12);
+}
